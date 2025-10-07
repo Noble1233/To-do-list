@@ -1,0 +1,49 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>To-Do List</title>
+
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600&display=swap" rel="stylesheet">
+
+
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <main class="app-container" aria-labelledby="app-title">
+    <header class="app-header">
+      <h1 id="app-title"> Victory To-Do</h1>
+      <p class="tagline">Focus. Ship. Repeat.</p>
+    </header>
+
+    <section class="todo-card" aria-label="To do app">
+      <form id="task-form" class="task-form" aria-label="Add new task">
+        <label for="task-input" class="visually-hidden">New task</label>
+        <input id="task-input" name="task" type="text" placeholder="What do you want to do?" autocomplete="off" required>
+        <button type="submit" class="btn add-btn" aria-label="Add task">Add</button>
+      </form>
+
+      <div class="controls-row">
+        <div class="left-info"><span id="items-left">0</span> items</div>
+        <div class="filters" role="tablist" aria-label="Filter tasks">
+          <button class="filter-btn active" data-filter="all" role="tab" aria-selected="true">All</button>
+          <button class="filter-btn" data-filter="active" role="tab" aria-selected="false">Active</button>
+          <button class="filter-btn" data-filter="completed" role="tab" aria-selected="false">Completed</button>
+        </div>
+        <button id="clear-completed" class="btn ghost">Clear completed</button>
+      </div>
+
+      <ul id="task-list" class="task-list" aria-live="polite"></ul>
+
+      <footer class="note">Tip: Double-click a task to edit it. Press Enter to save.</footer>
+    </section>
+
+    <footer class="page-footer">
+      <small>Responsive To-Do • Local storage • Accessible</small>
+    </footer>
+  </main>
+
+  <script src="script.js" defer></script>
+</body>
+</html>
